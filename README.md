@@ -8,6 +8,12 @@ I care about whether the result works, what it takes to maintain, and whether so
 
 ## AI-assisted development
 
+Cadence, Seldon, Headroom and burnrate are Claude Code plugins, and all four install from [Foundation](https://github.com/crenshawdev/foundation), one marketplace that points at each plugin's own repository.
+
+```
+/plugin marketplace add crenshawdev/foundation
+```
+
 ### Cadence
 
 A Claude Code plugin for a single developer working on software they expect to maintain.
@@ -17,6 +23,14 @@ Cadence keeps requirements, decisions, plans and results in the repository. Plan
 Testing gets an agreed scope and a stopping point. The checks need to establish something useful, run unattended, and justify the effort they add.
 
 [Documentation](https://crenshawdev.github.io/cadence/) · [Repository](https://github.com/crenshawdev/cadence)
+
+### Seldon
+
+A Claude Code plugin that does the design work before Cadence builds anything.
+
+Seldon interviews you about what you want to build, then writes a brief, a PRD, an architecture spine and a set of epics. Cadence builds each epic as a phase, and because the boundaries are fixed first, the phases come out small.
+
+[Repository](https://github.com/crenshawdev/seldon)
 
 ### Terminus
 
@@ -36,13 +50,21 @@ The design records what was approved, which agent did the work, and what checks 
 
 **In development. Not ready to use.**
 
-[Design and current status](https://github.com/jcrenshaw-dev/baley)
+[Design and current status](https://github.com/crenshawdev/baley)
 
 ### burnrate
 
 A report of your Claude Code token usage by project, model, command, session and rate-limit window. It reads local transcripts and produces a self-contained HTML report you can open in your browser.
 
 [Repository](https://github.com/crenshawdev/burnrate)
+
+### Headroom
+
+A reminder to `/clear` when a session's context fills past a point you choose.
+
+The reminder is a toast that stays out of the transcript, so it never reaches the model and costs no tokens. Headroom never runs `/clear` for you.
+
+[Repository](https://github.com/crenshawdev/headroom)
 
 ## Linux desktop
 
