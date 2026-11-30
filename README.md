@@ -6,7 +6,19 @@ I spend a lot of time working with coding agents. Decisions get lost between ses
 
 I care about whether the result works, what it takes to maintain, and whether someone else can understand it well enough to use it. That includes the documentation: how to get started, what the settings change, what happens to your data, and where the limitations are.
 
-## AI-assisted development
+## The Foundation
+
+![The Foundation](https://raw.githubusercontent.com/crenshawdev/foundation/main/assets/foundation/foundation-banner.png)
+
+The Foundation is the family of tools I'm building for AI-assisted development. They hold up the work around a coding agent: the design, the plan, the history, the cost and the context are recorded and there when you need them, and otherwise they stay out of your way. The Claude Code plugins install from one marketplace, `crenshawdev/foundation`. Terminus is a standalone binary with its own installer.
+
+### Seldon
+
+A Claude Code plugin that does the design work before Cadence builds anything.
+
+It interviews you about what you want to build, then writes a brief, a PRD, an architecture spine and a set of epics. The boundaries are fixed before any code is planned, so each Cadence phase comes out small.
+
+[Repository](https://github.com/crenshawdev/seldon)
 
 ### Cadence
 
@@ -28,21 +40,17 @@ You control which projects it reads, how long it keeps sessions, and how much ar
 
 [Documentation](https://crenshawdev.github.io/terminus/) · [Repository](https://github.com/crenshawdev/terminus)
 
-### Baley
-
-I'm building Baley to enforce the process around work done by coding agents.
-
-The design records what was approved, which agent did the work, and what checks actually ran. That evidence determines whether the work can move forward. You set the requirements and make the decisions that need human judgment.
-
-**In development. Not ready to use.**
-
-[Design and current status](https://github.com/jcrenshaw-dev/baley)
-
 ### burnrate
 
-A report of your Claude Code token usage by project, model, command, session and rate-limit window. It reads local transcripts and produces a self-contained HTML report you can open in your browser.
+A dashboard of your Claude Code token usage by project, model, command, session and rate-limit window. It reads local transcripts and writes one self-contained HTML file you can open in your browser.
 
 [Repository](https://github.com/crenshawdev/burnrate)
+
+### Headroom
+
+A Claude Code mod that reminds you to `/clear` when your session's context fills past a point you choose. The reminder is a toast that stays out of the transcript, so it costs no tokens, and Headroom never runs `/clear` for you.
+
+[Repository](https://github.com/crenshawdev/headroom)
 
 ## Linux desktop
 
