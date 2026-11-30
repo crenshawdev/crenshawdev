@@ -20,6 +20,12 @@ It interviews you about what you want to build, then writes a brief, a PRD, an a
 
 [Repository](https://github.com/crenshawdev/seldon)
 
+Cadence, Seldon, Headroom and burnrate are Claude Code plugins, and all four install from [Foundation](https://github.com/crenshawdev/foundation), one marketplace that points at each plugin's own repository.
+
+```
+/plugin marketplace add crenshawdev/foundation
+```
+
 ### Cadence
 
 A Claude Code plugin for a single developer working on software they expect to maintain.
@@ -29,6 +35,14 @@ Cadence keeps requirements, decisions, plans and results in the repository. Plan
 Testing gets an agreed scope and a stopping point. The checks need to establish something useful, run unattended, and justify the effort they add.
 
 [Documentation](https://crenshawdev.github.io/cadence/) · [Repository](https://github.com/crenshawdev/cadence)
+
+### Seldon
+
+A Claude Code plugin that does the design work before Cadence builds anything.
+
+Seldon interviews you about what you want to build, then writes a brief, a PRD, an architecture spine and a set of epics. Cadence builds each epic as a phase, and because the boundaries are fixed first, the phases come out small.
+
+[Repository](https://github.com/crenshawdev/seldon)
 
 ### Terminus
 
@@ -49,6 +63,14 @@ A dashboard of your Claude Code token usage by project, model, command, session 
 ### Headroom
 
 A Claude Code mod that reminds you to `/clear` when your session's context fills past a point you choose. The reminder is a toast that stays out of the transcript, so it costs no tokens, and Headroom never runs `/clear` for you.
+
+[Repository](https://github.com/crenshawdev/headroom)
+
+### Headroom
+
+A reminder to `/clear` when a session's context fills past a point you choose.
+
+The reminder is a toast that stays out of the transcript, so it never reaches the model and costs no tokens. Headroom never runs `/clear` for you.
 
 [Repository](https://github.com/crenshawdev/headroom)
 
